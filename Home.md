@@ -1,5 +1,14 @@
 Welcome to the JavaProjetB3 wiki!
 
-pour binder le driver de mysql au projet java :
+pour binder le driver de mysql au projet java sur IntelliJ :
 
-https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-installing-classpath.html
+Aller dans la classe JDBC, configurer les variables en static ave cles données de votre bd.
+
+File --> Projet Structure... --> Libraries --> + Java --> Choisir le dossier mysql-connector-java-5.1.45 dans le projet --> OK --> OK --> OK
+
+Exécutez le projet avec, en première ligne de la méthode main de la classe Main :
+
+JDBC.getInstance().getConnection();
+
+Si rien n'apparait dans la console de l'IDE hormis des WARNING c'est bon.
+
