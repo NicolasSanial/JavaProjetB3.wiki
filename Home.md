@@ -2,7 +2,7 @@
 
 Pour binder le driver de mysql au projet java sur IntelliJ :
 
-Aller dans la classe JDBC, configurer les variables en static ave cles données de votre bd.
+Aller dans la classe JDBC, configurer les variables en static avec les données de votre bd.
 
 **File --> Projet Structure... --> Libraries --> + Java --> Choisir le dossier mysql-connector-java-5.1.45 dans le projet --> OK --> OK --> OK**
 
