@@ -1,9 +1,9 @@
-## Installation de Java :
+# Installation de Java :
 
-### Linux (Ubuntu/Debian) :
+# Linux (Ubuntu/Debian) :
 
 
-## Connexion à la BDD Mysql :
+# Connexion à la BDD Mysql :
 
 Pour binder le driver de mysql au projet java sur IntelliJ :
 
