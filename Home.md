@@ -2,6 +2,32 @@
 
 ## Linux (Ubuntu/Debian) :
 
+Installation Oracle JDK
+
+    téléchargez le JDK dans la version souhaitée sur le site de Oracle
+
+    dézippez le JDK dans le répertoire /usr/lib/jvm
+
+    installez dans “update-alternatives” la JRE (java) : sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/[votre_jdk]/jre/bin/java priorité (priorité = un nombre de tri dans la liste des JDK de update-alternatives. Peu important).
+
+    installez dans “update-alternatives” le JDK (javac) : sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/[votre_jdk]/bin/javac priorité (priorité = un nombre de tri dans la liste des JDK de update-alternatives. Peu important).
+
+    sélectionnez le JRE par défaut : sudo update-alternatives --config java (puis sélectionnez le JRE)
+
+    sélectionnez le JDK par défaut : sudo update-alternatives --config javac (puis sélectionnez le JDK)
+
+
+Vous pourrez switchez entre les différentes versions de Java (et javac) via la commande sudo update-alternatives --config .
+
+
+Télécharger le JDK :
+
+http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html
+
+
+
+## Windows (10) :
+
 
 # Connexion à la BDD Mysql :
 
