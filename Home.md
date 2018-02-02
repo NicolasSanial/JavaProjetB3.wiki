@@ -1,6 +1,6 @@
 # Installation de Java :
 
-# Linux (Ubuntu/Debian) :
+## Linux (Ubuntu/Debian) :
 
 
 # Connexion à la BDD Mysql :
